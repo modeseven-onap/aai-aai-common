@@ -61,7 +61,7 @@ limitations under the License.
     <hamcrest.core.version>2.2</hamcrest.core.version>
     <jaxb.version>2.3.1</jaxb.version>
     <jaxrs.version>2.1.1</jaxrs.version>
-    <jcommander.version>1.78</jcommander.version>
+    <jcommander.version>1.82</jcommander.version>
     <jnr.ffi.version>2.2.12</jnr.ffi.version>
     <jolt.version>0.1.8</jolt.version>
     <jopt.simple.version>5.0.4</jopt.simple.version>
