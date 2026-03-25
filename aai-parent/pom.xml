@@ -114,7 +114,7 @@ limitations under the License.
     <sonar.scanner.version>3.7.0.1746</sonar.scanner.version>
 
     <json.simple.version>1.1.1</json.simple.version>
-    <aspectj.version>1.9.1</aspectj.version>
+    <aspectj.version>1.9.25.1</aspectj.version>
     <logging.analytics.version>1.5.1</logging.analytics.version>
   </properties>
 
